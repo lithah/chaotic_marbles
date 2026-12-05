@@ -8,7 +8,7 @@ Music = Teknoaxe (CC BY 4.0)
 
 Graphics = lithah
 
-Code = 90% humanmade/10% AI (Gemini)
+Code = 90% humanmade/10% AI (Gemini/Grok)
 
 Libraries = anim8 (MIT), push (MIT), love-console (ISC) & windfield (see source file)
  -- https://github.com/rameshvarun/love-console (Copyright (c) Varun Ramesh)
