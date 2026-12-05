@@ -222,6 +222,8 @@ laser = {}
 loadGame()
 autosave = 20
 sdt = 5 --save deletion timer
+XpaddleCheck = 0
+pPosCheckTimer = 0.001
 end
 
 
@@ -232,6 +234,15 @@ end
 function love.update(dt) ----------------------------------------------------------------------------
 
 
+if menu.screen == 3 then
+  print(pPosCheckTimer)
+pPosCheckTimer = pPosCheckTimer - dt
+end
+
+if menu.screen == 3 and pPosCheckTimer <= 0 then
+XpaddleCheck = pPosX
+pPosCheckTimer = 0.001
+end
 
   if keypressed("p") then
  print(creatorTools.spriteID..creatorTools.blockID)
@@ -556,30 +567,30 @@ end
 if isPaused == false then
   if paddle.moveable == "mouse" then
     if powerups.enlarge == false then
-paddle.hitbox1:setPosition(mPosX-30,410+60)
-paddle.hitbox2:setPosition(mPosX,410+60)
-paddle.hitbox3:setPosition(mPosX+30,410+60)
+paddle.hitbox1:setPosition(XpaddleCheck-30,410+60)
+paddle.hitbox2:setPosition(XpaddleCheck,410+60)
+paddle.hitbox3:setPosition(XpaddleCheck+30,410+60)
   end
       if powerups.enlarge == true then
-paddle.hitbox1:setPosition(mPosX-40,410+60)
-paddle.hitbox2:setPosition(mPosX,410+60)
-paddle.hitbox3:setPosition(mPosX+40,410+60)
+paddle.hitbox1:setPosition(XpaddleCheck-40,410+60)
+paddle.hitbox2:setPosition(XpaddleCheck,410+60)
+paddle.hitbox3:setPosition(XpaddleCheck+40,410+60)
   end
   end
  if paddle.moveable == "keyboard" then
   if powerups.enlarge == false then
   if pdp == false then
-  paddle.hitbox1:setPosition(mPosX-30,410+60)
-paddle.hitbox2:setPosition(mPosX,410+60)
-paddle.hitbox3:setPosition(mPosX+30,410+60)
+  paddle.hitbox1:setPosition(XpaddleCheck-30,410+60)
+paddle.hitbox2:setPosition(XpaddleCheck,410+60)
+paddle.hitbox3:setPosition(XpaddleCheck+30,410+60)
 pdp = true
   end
 end
         if powerups.enlarge == true then
             if pdp == false then
-paddle.hitbox1:setPosition(mPosX-40,410+60)
-paddle.hitbox2:setPosition(mPosX,410+60)
-paddle.hitbox3:setPosition(mPosX+40,410+60)
+paddle.hitbox1:setPosition(XpaddleCheck-40,410+60)
+paddle.hitbox2:setPosition(XpaddleCheck,410+60)
+paddle.hitbox3:setPosition(XpaddleCheck+40,410+60)
 pdp = true
             end
   end
