@@ -1,0 +1,17 @@
+The code or the art here present are not to be modified or used to train large language models (LLM);
+also refered as artificial inteligence (AI); it may only be used to understand the codebase, or help 
+ONLY to teach somebody a concept needed to allow them to modify the codebase by themselves.
+
+This aplies to the code, and the art hereby present; also including the music; which may have other
+terms; depending on the correspondant artists.
+
+Only in the case of complete inability to do a modification; the person MAY allow help from LLM/AI,
+but must state on the codebase as a comment where the LLM/AI was used; and why, from start to end.
+
+This policy is made purely to keep this as a project where people learn to code; with its dificulties
+and challenges; and the abuse of LLM/AI will disturb with the ability of the person modifiying the code
+to learn the concepts; and to keep lazy modifications to be made to the project or codebase.
+
+LLM/AI keeps on being a pretty controversial topic; being highly polutant to the environment,
+a political tool, a copyright risk, and a digital privacy danger zone, so its recomended (NOT 
+an obligation) to use local LLM/AI; reducing these concerns, or similar solutions.

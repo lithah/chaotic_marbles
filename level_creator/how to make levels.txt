@@ -1,0 +1,5 @@
+Well, most of the things you have to know are on the levelGen.lua file; when you press shift on the
+designated space; this tool will write the exact code needed to use it on the main game; you'll just have
+to copy it from the graphics.txt and hitboxes.txt, and transfer it to the levelGen.lua file; ALL PROGRESS 
+WILL BE DELETED UPON REOPENING; IT'L NOT BE SAVED; AND WHEN THE PROGRAM IS OPENED AGAIN; IT'L BE DELETED, 
+so whenever you make a level; save the graphics.txt and hitboxes.txt, and transfer them accordingly.
